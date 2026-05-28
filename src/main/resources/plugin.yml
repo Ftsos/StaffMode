@@ -1,0 +1,26 @@
+name: Staffmode
+version: ${project.version}
+main: me.ftsos.staffmode.staffmode.Staffmode
+authors: [ ftsos ]
+description: StaffMode
+commands:
+  mod:
+    description: A simple mod command
+    aliases:
+      - staff
+  gm:
+    description: a simple alias of gamemode
+  gmc:
+    description: alias for gamemode 1
+  gms:
+    description: alias for gamemode 0
+  staffchat:
+    description: the staffchat toggle
+    aliases:
+      - sc
+  s:
+    description: teleports a player to you
+  staffmode:
+    description: Staffmode plugin help
+softdepend:
+  - PlaceholderAPI

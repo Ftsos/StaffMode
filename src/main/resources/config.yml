@@ -1,0 +1,66 @@
+# -------------------------------------------------------------------
+#
+#           ░█▀▀░▀█▀░█▀█░█▀▀░█▀▀░█▄█░█▀█░█▀▄░█▀▀
+#           ░▀▀█░░█░░█▀█░█▀▀░█▀▀░█░█░█░█░█░█░█▀▀
+#           ░▀▀▀░░▀░░▀░▀░▀░░░▀░░░▀░▀░▀▀▀░▀▀░░▀▀▀
+#                                                by Ftsos
+# -------------------------------------------------------------------
+# This plugin is a Staff moderation helper for a plugin
+# Features:
+#    Commands:
+#      - Gamemode Aliases Commands (/gm, /gmc, /gms)
+#      - Teleport Alias Command (/s)
+#    Features:
+#      - Moderation or Staff mode (/mod or /staff)
+#      - Staff Chat (/staffchat)
+#      - Vanish (Staff menu)
+#      - Inventory Spy (Staff menu)
+#      - Break block / Place block / Drop item toggleable on gui (Staff menu)
+#      - Random Teleport (Staff menu)
+#      - Scoreboard (Lag and Vanish States)
+# ---------------------------------------------------------------------
+# Contact:
+#  Discord: F_tsos#4081
+#  Github: https://github.com/Ftsos
+# ---------------------------------------------------------------------
+
+
+#It's the command that it's going to be executed when the freeze item is used
+#%player% is the name of the player we're going to freeze (this is going to execute from the player)
+freeze-command: freeze %player%
+staffmodeCommand:
+  text: "\n&a
+ ----------------------------------------------------\n
+            &2&l&oStaffmode
+                                    &8by &6Ftsos\n
+ \n
+ &6Staffmode &9is a Staff moderation helper plugin\n
+ \n
+ &9Features:\n
+    &cCommands:\n
+      &a- &8Gamemode Aliases Commands (/gm, /gmc, /gms)\n
+      &a- &8Teleport Alias Command (/s)\n
+    &cFeatures:\n
+      &a- &8Moderation or Staff mode (/mod or /staff)\n
+      &a- &8Staff Chat (/staffchat)\n
+      &a- &8Vanish (Staff menu)\n
+      &a- &8Inventory Spy (Staff menu)\n
+      &a- &8Break block / Place block / Drop item toggleable on gui (Staff menu)\n
+      &a- &8Random Teleport (Staff menu)\n
+      &a- &8Scoreboard (Lag and Vanish States)\n
+      \n
+ &9Contact:\n
+  &1Discord: &fF_tsos#4081\n
+  &0Github: &fhttps://github.com/Ftsos\n
+ &a----------------------------------------------------"
+  block: false
+  permission: "staffmode.staffmodeCommand"
+  blockedMessage: "Unknown Command"
+  noPermission: "&cYou must be a staff member to execute this command."
+modCommand:
+  noPermission: "&cYou must be a mod to execute this command."
+staffChat:
+  noPermission: "&cYou must be a mod to execute this command."
+bringCommand:
+  #Also known as "s" commmand
+  noPermission: "&cYou must be a mod to execute this command."
